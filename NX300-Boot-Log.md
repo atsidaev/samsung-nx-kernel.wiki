@@ -887,5 +887,4 @@ Turning on, entering Wi-Fi mode and connecting to AP.
 [   11.918342] cfg80211: Calling CRDA for country: RU
 [   12.194219] ath6kl: [1128:ath6kl_open()] Enter
 [   12.194235] ath6kl: [1134:ath6kl_open()] wmi is ready
-nx300:/#
 ```
